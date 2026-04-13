@@ -28,7 +28,7 @@ The implementation follows the original ViT architecture:
 ## 📁 Project Structure
 
 ```
-vit-from-scratch/
+vit-reimplementation/
 │── vit.py        # Full Vision Transformer implementation (single file)
 │── README.md     # Project documentation
 ```
